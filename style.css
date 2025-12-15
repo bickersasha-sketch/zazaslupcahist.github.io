@@ -1,0 +1,207 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-decoration: none;
+}
+
+body {
+	background-color: grey;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	 background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url("images/zdj1.jpg") center/cover no-repeat;
+	align-items: center;
+	height: 30%;
+	position: fixed;
+}
+
+.logo {
+	display: flex;
+	justify-content: space-between;
+	
+}
+
+.logo img {
+	width: 120px;
+	height: 120px;
+	margin-left: 25px;
+}
+
+.slupca {
+	color: white;
+	text-align: center;
+}
+
+.navi a{
+	color: white;
+}
+
+.navi a:hover {
+	color: #1D0A5A;
+	text-decoration: underline;
+	background-color: #C9A30A;
+	padding: 15px 15px;
+	border-radius: 5px;
+}
+
+.navi ul {
+    margin-left: 25px;
+	margin-right:25px;
+    font-weight: bold;
+	display: flex;
+	justify-content: space-between;
+	gap: 15px;
+	list-style: none;
+	align-items: center;
+}
+
+.linia {
+	background-color: blue;
+	width: 100%;
+	height: 5px;
+}
+
+.about {
+	 background: radial-gradient(circle at center, #0A1B80 0%, #C9A30A 40%, #111 100%);
+	border-radius: 10px;
+	text-align: center;
+	padding: 15px 20px;
+	margin: 15px;
+	margin-top: 333px;
+	color: white;
+	box-shadow: 5px 5px 20px #80680A;
+}
+
+.about ul{
+	margin-left: 25px;
+	text-align: left;
+	margin-top: 15px;
+	margin-bottom: 15px;
+}
+
+.galeria {
+	background: radial-gradient(circle at center, #C9A30A 0%, #0A1B80 40%, #111 100%);
+	border-radius: 10px;
+	margin: 15px 15px;
+	padding: 20px 20px;
+}
+
+.srodek {
+	text-align: center;
+	color: white;
+	font-weight: bold;
+	
+}
+
+.boxy {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+	margin: 15px;
+	
+
+}
+
+.box {
+	color: white;
+	background-color: #BFAE16;
+	border-radius: 6px;
+	padding: 15px 15px;
+	max-width: 300px;
+	box-shadow: 5px 5px 20px #BFAE16;
+}
+
+.box h3 {
+	font-weight: bold;
+}
+
+.box img {
+	margin-top: 10px;
+	width: 100%;
+	height: 200px;
+	
+}
+
+
+.contact-main {
+	width: 98%;
+	 background: radial-gradient(circle at center, #0A1B80 0%, #C9A30A 40%, #111 100%);
+	border-radius: 10px;
+	margin: 15px 15px;
+	padding:  15px 20px;
+}
+
+.contact-info {
+	background-color: #0A177A;
+	padding: 15px 15px;
+	border-radius: 10px;
+	color: white;
+	box-shadow: 5px 5px 20px #BFAE16;
+}
+
+.contact-info h3 {
+	margin: 10px;
+}
+
+.contact-info p {
+	margin-left: 10px;
+}
+
+
+.contact-form {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background: linear-gradient(to bottom, #0a1e7a, #07145a);
+    border: 3px solid #d4b100;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(212, 177, 0, 0.6);
+    font-family: Arial, sans-serif;
+}
+
+
+.contact-form label {
+    margin-bottom: 6px;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #ffe066;
+    font-size: 15px;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 2px solid #d4b100;
+    background-color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(to bottom, #ffeb3b, #d4b100);
+    border: none;
+    border-radius: 10px;
+    color: #07145a;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+
+.contact-form button:hover {
+    background: linear-gradient(to bottom, #fff176, #ffca28);
+    box-shadow: 0 0 12px rgba(255, 235, 59, 0.9);
+    transform: scale(1.03);
+}
